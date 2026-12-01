@@ -1,0 +1,27 @@
+{
+  "name": "AstroMate — Aventura Espacial de Matemáticas",
+  "short_name": "AstroMate",
+  "description": "Aprende y domina las tablas de multiplicar del 0 al 10 en una aventura espacial diseñada para niños de primaria.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1E2A78",
+  "theme_color": "#26348F",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

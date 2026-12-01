@@ -1,0 +1,304 @@
+/* ==========================================================================
+   AstroMate — Componentes Reutilizables (Botones táctiles 3D, Header, Modales)
+   ========================================================================== */
+
+/* Cabecera superior compacta */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 52px;
+  flex-shrink: 0;
+}
+
+.top-bar__left,
+.top-bar__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Pill del jugador actual */
+.player-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 5px 14px 5px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-glass);
+  border: 2px solid var(--border-glass);
+  color: var(--text-light);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 0.14s ease, background 0.15s ease;
+}
+
+.player-pill:active {
+  transform: scale(0.95);
+  background: var(--surface-glass-strong);
+}
+
+.player-pill__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.player-pill__name {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Botón circular de icono (volver, silencio, info) */
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.35rem;
+  background: var(--surface-glass);
+  border: 2px solid var(--border-glass);
+  color: var(--text-light);
+  transition: transform 0.14s ease, background 0.15s ease;
+  flex-shrink: 0;
+}
+
+.icon-btn:active {
+  transform: scale(0.92);
+  background: var(--surface-glass-strong);
+}
+
+.icon-btn--muted {
+  opacity: 0.72;
+}
+
+/* Botones principales táctiles estilo 3D infantil */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: var(--tap-min);
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(3px) scale(0.985);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: var(--color-rocket);
+  color: #FFFFFF;
+  box-shadow: 0 5px 0 var(--color-rocket-dark), var(--shadow-soft);
+}
+
+.btn--primary:active:not(:disabled) {
+  box-shadow: 0 2px 0 var(--color-rocket-dark);
+}
+
+.btn--star {
+  background: var(--color-star);
+  color: var(--text-dark);
+  box-shadow: 0 5px 0 var(--color-star-dark), var(--shadow-soft);
+}
+
+.btn--star:active:not(:disabled) {
+  box-shadow: 0 2px 0 var(--color-star-dark);
+}
+
+.btn--nebula {
+  background: var(--color-nebula);
+  color: #FFFFFF;
+  box-shadow: 0 5px 0 var(--color-nebula-dark), var(--shadow-soft);
+}
+
+.btn--nebula:active:not(:disabled) {
+  box-shadow: 0 2px 0 var(--color-nebula-dark);
+}
+
+.btn--planet {
+  background: var(--color-planet);
+  color: #FFFFFF;
+  box-shadow: 0 5px 0 var(--color-planet-dark), var(--shadow-soft);
+}
+
+.btn--planet:active:not(:disabled) {
+  box-shadow: 0 2px 0 var(--color-planet-dark);
+}
+
+.btn--ghost {
+  background: var(--surface-glass);
+  border: 2px solid var(--border-glass);
+  color: var(--text-light);
+  box-shadow: none;
+}
+
+.btn--ghost:active:not(:disabled) {
+  background: var(--surface-glass-strong);
+  transform: scale(0.97);
+}
+
+/* Tarjeta clara principal */
+.card {
+  background: var(--surface-card);
+  color: var(--text-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-card);
+}
+
+/* Insignia de estrellas o racha */
+.stat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 209, 102, 0.2);
+  border: 2px solid rgba(255, 209, 102, 0.55);
+  color: var(--color-star);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.stat-badge--streak {
+  background: rgba(255, 123, 84, 0.24);
+  border-color: rgba(255, 123, 84, 0.65);
+  color: #FFE2D6;
+}
+
+/* Barra de progreso de sesión con cohete */
+.progress-track {
+  position: relative;
+  flex: 1;
+  height: 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.18);
+  overflow: visible;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--color-nebula), var(--color-star));
+  transition: width 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  position: relative;
+}
+
+.progress-rocket {
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  font-size: 1.25rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Estrellas visuales (0..3) */
+.stars-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.star-icon {
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.star-icon--empty {
+  opacity: 0.28;
+  filter: grayscale(1);
+}
+
+/* Bottom Sheet / Modal ligero */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: rgba(11, 16, 48, 0.68);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  animation: fadeIn 0.18s ease-out;
+}
+
+.sheet-panel {
+  width: 100%;
+  max-width: var(--shell-max-width);
+  background: var(--surface-card);
+  color: var(--text-dark);
+  border-radius: var(--radius-lg);
+  padding: 22px 20px calc(22px + env(safe-area-inset-bottom));
+  box-shadow: 0 -8px 34px rgba(10, 14, 48, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: sheetUp 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sheet-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface-soft);
+  color: var(--text-dark);
+  font-size: 1.2rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+
+/* Toast de aviso discreto */
+.toast {
+  position: fixed;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-effects);
+  background: #141B4D;
+  color: #FFFFFF;
+  border: 2px solid var(--color-star);
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-card);
+  animation: fadeSlideIn 0.2s ease-out;
+}

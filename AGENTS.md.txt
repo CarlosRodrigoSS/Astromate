@@ -1,0 +1,17 @@
+# Reglas del Proyecto: Plataforma Educativa de Matemáticas (Primaria)
+
+## 1. Visión y Escalabilidad
+- Este proyecto es una App Web Progresiva (PWA) educativa para niños de 7 años (2.º de primaria).
+- Aunque la Fase 1 se centra exclusivamente en **Multiplicaciones (tablas del 0 al 10)**, toda la arquitectura (rutas/vistas, base de datos, estado y motores de ejercicios) debe ser **modular y escalable** para integrar en el futuro: Sumas, Restas, Divisiones y Fracciones sin refactorizar el núcleo.
+
+## 2. Diseño UI/UX (Mobile-First estricto)
+- **Prioridad móvil:** Diseñar primero para pantallas de 360px a 430px de ancho (`100dvh` sin scroll vertical innecesario durante el juego) y adaptar limpiamente a escritorio.
+- **Accesibilidad infantil:** Tipografía redondeada y legible (ej. Nunito o Fredoka desde Google Fonts), botones táctiles grandes (`min-height: 56px`, buen espaciado para evitar toques accidentales) y colores alegres de alto contraste.
+- **Feedback multisensorial:** 
+  - Audio sintetizado mediante **Web Audio API** (cero dependencia de archivos `.mp3` externos para evitar latencia) con sonidos distintos para: clic de botón, respuesta correcta y error amigable, más un botón global de silencio.
+  - Micro-animaciones CSS fluidas (rebote al tocar, sacudida suave en error, confeti/estrellas al completar niveles).
+
+## 3. Estándares de Código y Stack
+- **Frontend:** HTML5 semántico, CSS3 modular con variables CSS (`:root`), JavaScript ES6+ modular (sin frameworks pesados).
+- **Backend / Analítica:** Integración con **Supabase** (PostgreSQL) mediante SDK ligero o REST API con variables de configuración centralizadas (`config.js`), con respaldo automático en `localStorage` si no hay conexión a internet (offline-first).
+- **Calidad:** Código limpio, comentado en español, funciones pequeñas con responsabilidad única y manejo seguro de errores en peticiones de red.

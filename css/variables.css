@@ -1,0 +1,75 @@
+/* ==========================================================================
+   AstroMate — Tokens de Diseño (Variables CSS)
+   Temática: Aventura Espacial Alegre (Mobile-First)
+   ========================================================================== */
+
+:root {
+  /* Tipografía infantil redondeada */
+  --font-display: 'Fredoka', 'Nunito', 'Comic Neue', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito', 'Fredoka', system-ui, -apple-system, sans-serif;
+
+  /* Fondo cósmico vibrante */
+  --bg-space-top: #2B3AA8;
+  --bg-space-mid: #1F2B7E;
+  --bg-space-bottom: #151D58;
+
+  /* Superficies y tarjetas */
+  --surface-card: #FFFFFF;
+  --surface-soft: #F3F6FF;
+  --surface-glass: rgba(255, 255, 255, 0.14);
+  --surface-glass-strong: rgba(255, 255, 255, 0.22);
+  --border-glass: rgba(255, 255, 255, 0.24);
+
+  /* Colores de marca y acción */
+  --color-star: #FFD166;
+  --color-star-dark: #E0A82E;
+  --color-rocket: #FF7B54;
+  --color-rocket-dark: #D95631;
+  --color-nebula: #2EC4B6;
+  --color-nebula-dark: #1E998D;
+  --color-planet: #5B7CFA;
+  --color-planet-dark: #3B5BDB;
+  --color-purple: #9B5DE5;
+  --color-purple-dark: #7439BE;
+
+  /* Feedback pedagógico (nunca agresivo) */
+  --color-success: #22C55E;
+  --color-success-dark: #159947;
+  --color-success-bg: #E7FCEE;
+  --color-wrong: #FF6B8B;
+  --color-wrong-dark: #D9486A;
+  --color-wrong-bg: #FFF0F3;
+  --color-hint-bg: #FFF8DC;
+  --color-hint-border: #F5B82E;
+
+  /* Texto */
+  --text-light: #FFFFFF;
+  --text-light-muted: rgba(255, 255, 255, 0.84);
+  --text-dark: #1C2559;
+  --text-muted: #5A6696;
+
+  /* Radios y sombras */
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 10px 26px rgba(13, 19, 64, 0.28);
+  --shadow-soft: 0 6px 16px rgba(21, 29, 88, 0.16);
+
+  /* Espaciado y áreas seguras */
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 22px;
+  --space-xl: 30px;
+
+  --tap-min: 56px;
+  --shell-max-width: 480px;
+
+  /* Z-index */
+  --z-backdrop: 0;
+  --z-app: 10;
+  --z-modal: 50;
+  --z-effects: 100;
+}

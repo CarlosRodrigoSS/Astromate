@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AstroMate — Aventura Espacial de Matemáticas</title>
+  <meta name="description" content="App educativa divertida para aprender y practicar las tablas de multiplicar del 0 al 10 en una aventura espacial." />
+  <meta name="theme-color" content="#26348F" />
+
+  <!-- PWA Android / General -->
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg" />
+
+  <!-- PWA iOS (Pantalla de inicio) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="AstroMate" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon.svg" />
+
+  <!-- Tipografía infantil redondeada (con fallback offline del sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/views.css" />
+</head>
+<body>
+  <!-- Fondo espacial animado ligero -->
+  <div class="space-backdrop" aria-hidden="true">
+    <span class="bg-star bg-star--1"></span>
+    <span class="bg-star bg-star--2"></span>
+    <span class="bg-star bg-star--3"></span>
+    <span class="bg-star bg-star--4"></span>
+    <span class="bg-star bg-star--5"></span>
+    <span class="bg-star bg-star--6"></span>
+  </div>
+
+  <!-- Contenedor raíz Mobile-First -->
+  <div id="app" class="app-shell" role="application" aria-live="polite">
+    <main class="splash-loading">
+      <div class="splash-rocket" aria-hidden="true">🚀</div>
+      <p class="splash-text">Preparando tu nave...</p>
+    </main>
+  </div>
+
+  <!-- Capa global para confeti y celebraciones -->
+  <div id="effects-layer" class="effects-layer" aria-hidden="true"></div>
+
+  <!-- Punto de entrada modular ES6+ -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
